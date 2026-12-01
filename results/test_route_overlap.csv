@@ -1,0 +1,9 @@
+cheap_model,tfidf_calls_cheap,minilm_calls_cheap,requests,only_strong_correct,only_cheap_correct
+gpt35,True,True,121,8,3
+gpt35,True,False,154,11,4
+gpt35,False,True,228,28,5
+gpt35,False,False,1603,395,79
+mistral7b,True,True,4,2,0
+mistral7b,True,False,25,10,1
+mistral7b,False,True,57,35,0
+mistral7b,False,False,2020,1228,67

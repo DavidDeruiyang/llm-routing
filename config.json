@@ -1,0 +1,13 @@
+{
+  "task_prefix": "mmlu-",
+  "models": {
+    "gpt35": "gpt-3.5-turbo-1106",
+    "mistral7b": "mistralai/mistral-7b-chat",
+    "gpt4": "gpt-4-1106-preview"
+  },
+  "strong_model": "gpt4",
+  "seed": 42,
+  "train_fraction": 0.70,
+  "validation_fraction": 0.15,
+  "accuracy_tolerance": 0.01
+}

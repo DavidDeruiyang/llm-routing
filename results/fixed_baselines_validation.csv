@@ -1,0 +1,4 @@
+split,policy,model,requests,correct,accuracy,accuracy_delta_pp,usd_per_1000,savings_pct,strong_call_pct
+validation,always_gpt35,gpt-3.5-turbo-1106,2103,1370,0.6514503090822634,-15.977175463623395,0.14290727532097003,90.1015424037521,0.0
+validation,always_mistral7b,mistralai/mistral-7b-chat,2103,559,0.265810746552544,-54.54113171659534,0.028543889681407517,98.02291044309112,0.0
+validation,always_gpt4,gpt-4-1106-preview,2103,1706,0.8112220637184974,0.0,1.443732762719924,0.0,100.0
